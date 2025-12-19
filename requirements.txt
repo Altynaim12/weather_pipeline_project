@@ -1,0 +1,5 @@
+requests
+pandas
+kafka-python
+apache-airflow
+python-dotenv
